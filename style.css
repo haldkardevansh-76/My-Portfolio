@@ -124,7 +124,7 @@ html,body{
  {
     background-color: azure;
     width:40px;
-    display: inline-block;
+    
     height: 40px;
     border-radius: 50%;
     align-items: center;
@@ -283,10 +283,13 @@ html,body{
     display: flex;
     background-color: rgb(88, 102, 94);
 }
+
+/*section3 & 4*/
+
 #main #section3{
     width: 100%;
     height: 100%;
-    background-color: antiquewhite;
+    background-color: white
 }
 #section3{
     display: flex;
@@ -315,7 +318,7 @@ html,body{
 #section3 .projects .pro_img{
     width: 40%;
     height: 100%;
-    background-image: url("./image.png");
+    background-image: url(Screenshot\ 2026-12-01\ 111252.jpg);
     background-size: cover;
     background-position: center;
 }
@@ -381,4 +384,81 @@ html,body{
     width: 50%;
     height: 100%;
     /* background-color: rgb(106, 246, 146); */
+}
+
+/* section 5 */
+#main #section5{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: aqua;
+}
+
+#section5 #form_txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    width: 40%;
+    height: 100%;
+    background-color: white;
+}
+
+#section5 #user_form{
+    height: 100%;
+    width: 60%;
+    background-color: azure;
+}
+
+/* #form_txt #form_img{
+    height: 100%;
+    width: 100%;
+    background-image: url("./Link\ de\ Pagamento\ InfinitePay\ -\ Para\ você\ lucrar\ mais.jpg");
+    justify-content: center;
+    align-items: center;
+}
+#form_txt #form_head{
+    height: 40%;
+    width: 100%;
+    background-color: aquamarine;
+}
+
+#form_txt #form_head h1{
+    
+} */
+/* #form_txt #form_img img{
+    height: 100%;
+    width: 100%;
+} */
+#form_txt #form_head {
+    height: 40%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px;
+    margin-top: 30px; /* Adds breathing room on left & right */
+    box-sizing: border-box; /* Keeps padding from overflowing width */
+    gap: 0.75rem; /* Space between h1 and p */
+}
+
+#form_txt #form_head h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+#form_txt #form_head p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-left: 0;
+    color: #1f2937;
+}
+
+#form_txt #form_img {
+    height: 60%; /* Matches remaining height (40% + 60% = 100%) */
+    width: 100%;
+    background-image: url("./Link\ de\ Pagamento\ InfinitePay\ -\ Para\ você\ lucrar\ mais.jpg");
+    background-size: contain; /* Prevents the headset from getting cropped */
+    background-repeat: no-repeat;
+    background-position: center;
 }
